@@ -73,6 +73,7 @@ redirect_from:
 * Computers & Mathematics with Applications
 * Advances in Computational Mathematics
 * Journal of Applied Mathematics and Computing
+* Journal of Mathematics
 
 ## Awards
 
