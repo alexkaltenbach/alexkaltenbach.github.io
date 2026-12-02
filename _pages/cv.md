@@ -37,6 +37,11 @@ redirect_from:
   Teaching and supervision of exercise sessions, seminars, theses, and lectures.  
   Supervisor: Prof. Dr. Michael Růžička  
 
+## Academic Affiliations
+
+* **Graduate Faculty Member**, 11/2026 – Present
+  Department of Mathematical Sciences, George Mason University, Fairfax, VA, USA
+
 ## Education
 
 * Dr. rer. nat. in Mathematics, University of Freiburg, 04/2019 – 09/2021  

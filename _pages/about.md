@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a postdoctoral researcher at the Technical University of Berlin in the research group *Differential Equations*, led by Prof. Etienne Emmrich.
+I am a postdoctoral researcher at the Technical University of Berlin in the research group *Differential Equations*, led by Prof. Etienne Emmrich, and a member of the Graduate Faculty at George Mason University (Fairfax, VA, USA).
 
 From 2027, I will serve as a principal investigator of **DOC-TWIN (MATH+)** and scientific co-lead of **LenhTVHM (DFG–NSFC)**, two [funded research projects](/third-party-funding/) on duality-based error control for digital twins and learning-enhanced iterative methods.
 
